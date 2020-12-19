@@ -53,7 +53,11 @@ the key of the hashmap is the vertex id and the value is the vertex itself.
 *mc which holds the number of changes that have been made in the graph
 *Edge_count that represent the numb er of edges in the graph, I use a specific object for this purpose,
  so that will be possible to know the number of edges at the graph in O(1)
-*
+edges of the graph:
+the edges of the graph are represented by two collection one that holds information about edges that go out from a specific node, and the second is a collection for edges going into a specific node
+* collection of edges that go into the node in the graph, this collection is a hashmap inside of a hashmap, the main key is the id of the source node and the value is another hashmap that contains all the edges going in this node, the inner hashmap key id the id of the destination node of the specific edge
+* collection of edges that go out from a node in the graph, this collection is a hashmap inside of a hashmap, the main key is the id of the source node and the value is another hashmap that contains all the edges going out from this node, the inner hashmap key id the id of the source node of the specific edge
+
 
 
 
