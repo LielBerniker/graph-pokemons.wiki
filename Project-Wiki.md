@@ -129,6 +129,8 @@ objects in the Ex2 class:
 * entry - refer to the object that operates the window open at the begging of the game to calculate data about the id of the user and the scenario he chose.
 * panel - the panel refers to the graphic context shown in the frame window.
 
+functions in the Ex2 class:
+*main - the main call the run function in two opsins , the first option is the 
 
 
 
