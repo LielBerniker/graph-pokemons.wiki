@@ -127,6 +127,8 @@ objects in the Ex2 class:
 * _screen - refer to a frame object that is a new window that the panel will operate on.
 * game_arena - an arena object that helps to calculate data for the algorithms in the Ex2.
 * entry - refer to the object that operates the window open at the begging of the game to calculate data about the id of the user and the scenario he chose.
+* panel - the panel refers to the graphic context shown in the frame window.
+
 
 
 
