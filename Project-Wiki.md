@@ -18,11 +18,14 @@ this class represent a vertex in a graph, the NodeData implements from the node_
  that holds the location of the node by a point with values of x,y,z.
 *the node contains info that can be used to insert information about the specific node
 *a tag used by the algorithms at the DWGraph_Algo class
- 
+* key conter that serlect an id for the node if the id was nor insert by the user to the constarctor of the node
+*the node weight - can be used for functions
+
 functions in the NodeData class:
 *set and get functions for the location of the node
 *set and get function for the information that the node contains
 *set and get function for the tag of the node
+*set and get function for the weight of the node
 
 the NodeDate class contain an inner class Geo_Location
 Geo_Location:
@@ -35,13 +38,17 @@ that can represent a coordinate at a 3-dimensional world
 this class represent an edge between to vertices in a graph, the EdgeData implements from the edge_data interface
 
 *the edge class conation object that contains the id of the source vertex of the edge
-* an object that contains the destination vertex of the edge
+* an object that contains the id of the destination vertex of the edge
 * info that holds information about the specific edge
+* Weight of the edge that represents the distance between the two vertices 
+* tag of the edge that can be used by the algorithms at the DWGraph_Algo class
 
-functions in the NodeData class:
+functions in the EdgeData class:
 *set and set functions to the source vertex of the edge
 *set and get functions to the destination vertex of the edge
 *set and get functions to the information about the edge
+*set and get functions to the tag of the edge
+*set and get functions to the weight about the edge
   
 DWGraph_DS:
 this class represent a Weighted Directed Graph, the DWGraph_DS implements from the directed_weighted_graph interface
@@ -62,10 +69,13 @@ functions in the DWGraph_DS class:
 * get a vertex from the graph by the vertex id, if there is no such a vertex return null
 *get an edge from the graph by the edge source vertex id and the destination vertex id, if there is no such an edge return null
 *add a new node to the graph; if this node id already exists do not add the node
-* connect - connecet between two vertices in the graph only if the two of the vertices are in the graph, by the id of the source vertex and the id of the destanation vertex. 
-if the edge already exists do nothing, if inserted a exists edge with different wight the function just change the edge wight
-
-
+* connect - connect between two vertices in the graph only if the two of the vertices are in the graph, by the id of the source vertex and the id of the destination vertex. 
+if the edge already exists do nothing, if inserted exists edge with a different weight the function just change the edge weight
+* getV this function returns a collection of all of the vertices in the graph, this function operates at O(1).
+ that because the collection used in the graph to hold the vertices is a hashmap.
+*getE - this function returns the collection of edges that goes out from the vertex id that the function gets.
+the function operates at O(1) because the information about the edges in the graph kept in a hashmap inside of a hashmap.
+*remove node- this function remove a node from the graph if the node 
 
 
 
