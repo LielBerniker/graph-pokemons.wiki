@@ -136,11 +136,13 @@ the user inserts the id and the scenario number to the command line and then the
 this function first creates a game base on the scenario number the user insert, then login to the game with the id the user inserts.
 then initiate the graph to the graph algorithm by the information about the graph from the game. set the arena object to contain the graph and the pokemons.
 then add all the agents to the game with the start vertex next to the pokemons with the highest value.
- after all the initiate part the function runs the game.
+ after the initial part, the function runs the game.
 while the game is running the information about the pokemons, agents, and time left is updated to the graphic context of the game.
-the function call an inner function to set all the information in the arena , information about the agents and pokemons from the game.
-than make the game move, that the function will not call an huge amount of moves , the function use the sleep function on the teread . the time the function staed sleep deoends on if there is any agents in the same edge with a pokemon or that their is 7 seconds left to the game.
-
+the function call an inner function to set all the information in the arena, information about the agents and pokemons from the game.
+then make the game move, that the function will not call a huge amount of moves, the function uses the sleep function on the thread. the time the function stated sleep depends on if there are any agents in the same edge with a pokemon or that there are 7 seconds left to the game.
+*init_graph_to_algo - this function get an information string of the graph in the game and a scenario number, then create a file with the scenario number that contains the graph information.
+then the graph algorithm loads the file with the graph scenario number.
+* init_pokemones  - this function gets information about the pokemons, creates a list of pekemons then initiates the pokemons in the arena object by the list. then return a Priority Queue of pokemons ordered by the highest vales in the top by the compare to function.
 
 
 
