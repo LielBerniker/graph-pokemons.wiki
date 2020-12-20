@@ -75,8 +75,32 @@ if the edge already exists do nothing, if inserted exists edge with a different 
  that because the collection used in the graph to hold the vertices is a hashmap.
 *getE - this function returns the collection of edges that goes out from the vertex id that the function gets.
 the function operates at O(1) because the information about the edges in the graph kept in a hashmap inside of a hashmap.
-*remove node- this function remove a node from the graph if the node 
+*remove node- this function removes a vertex from the graph if the vertex exists in the graph, the function also delete all of the edges that are going out from the vertex, and all of the edges that go into that vertex
+*remove edge - this function removes an edge between two vertices in the graph, remove the edge only if the two vertices and the edge exists in the graph.
+*node size - return the number of vertices in the graph, operates at O(1) because it returns the size of the collection of the vertices.
+*edge size- return the number of the edges in the graph, operate at O(1) that is because the function use the object edge counter that count the number of edges.
+*get MC- return the number of changes in the graph at O(1) ,the function use the MC counter to return the number of changes.
+*equals - return true or false if the object of type graph that the function gets is equal to the current graph. 
+copare the number of vertices , edges, and check if all of the vertices are similar , and if the edges are equal.
 
+ DWGraph_Algo:
+this class represent a algorithems that opreates on a Weighted Directed Graph , the  DWGraph_Algo implements from the  dw_graph_algorithms interface.
+
+objects in the  DWGraph_Algo class:
+*Graph1 - is a Weighted Directed Graph that the calss oparetes on.
+
+functions in the DWGraph_Algo class:
+*init - initiate a grpah , by the graph the function gets
+*get graph - return rhe current graph that the algorithems operate on 
+* copy - return a deep copy of the graph by copying all the nodes and the edges that goes out from each node.
+*is connected - this function return true or false if the graph is connected or not, return true only if from any vertex in the graph it can be reached to any other vertex.
+doing so by first chose a vertex and from the graph and use an inner function path_to_all,
+ that return true if it can be reached from this vertex to all of the verteices in thr graph.
+if the inner function return true that cretae a copy of the graph withe the same vertices but all of the edges go to the opeset wa, doing so with the inner function copy_backward.
+than check if the new grah is connected with the same vertex , if so return true. else false.
+*shortest Path Dist - return the shortest path from a vertex in the graph to a seconed vertex.
+return the distance only if there is a valid path from one vertex to the seconed and only if the vertex are in the graph, if not return -1. calculate the path by an inner function shortestPath
+*
 
 
 
