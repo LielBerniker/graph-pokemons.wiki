@@ -152,6 +152,18 @@ then initiate the arena collection of agents.
 first, the function set the pokemons in the arena, then set the agents details in the arena, set the agents pokemon to search, and set the path of vertices agents should take to get to the pokemon they looking for.
 * init_screen - initiate function to the frame in the bigging of the game
 
+Arena:
+the Arena class help to contain information about the game, information about agents, time to the end of the game, pokemons, graph.
+ the Arena also contains functions that useful for the algorithms at the Ex2 class. 
+
+objects in the Arena class:
+*EPS1, EPS - this object help to manage the distance of eating a pokemon in the game
+*_gg - represent the graph that the game operates on
+*_pokemons - refer to a collection of the pokemons in the game
+*time - refer to the time until the end of the game
+*_info - refer to an information about the game
+*
+
 
 
 
