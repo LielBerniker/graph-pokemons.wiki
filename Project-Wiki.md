@@ -130,7 +130,9 @@ objects in the Ex2 class:
 * panel - the panel refers to the graphic context shown in the frame window.
 
 functions in the Ex2 class:
-*main - the main call the run function in two opsins , the first option is the 
+*main - the main call the run function in two options, the first option is the 
+the user insert the id and the scenario number to the command line and then the thread run, the second option is the user can insert the id and scenario through the entry window.
+* run - this function oprate as the run for the thread in  the Ex2
 
 
 
