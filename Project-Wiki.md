@@ -161,8 +161,27 @@ objects in the Arena class:
 * _gg - represent the graph that the game operates on
 * _pokemons - refer to a collection of the pokemons in the game
 * time - refer to the time until the end of the game
-* _info - refer to an information about the game
-*
+* _info - refer to information about the game
+* MIN , MAX - refer to a minimum and maximum points
+*  agents_information - a collection that holds all of the information about the agents
+
+functions in the Arena class:
+* set Time - set the current time to end the game
+* get Time  - get the current time to end
+* set Pokemons - set the collection of pokemons bt the collection gets by the function.
+* set Graph - set the graph that the game operates on, by the graph the function gets.
+* get Pokemons - return a collection of the current pokemon information
+*  get Graph - return the current graph in the arena
+* get_info - return a collection of the information about the arena
+* set_info - set the information about the graph
+* GraphRange - return the range of the graph in a two dimensional range
+* w2f - get the graph range and resize it to the frame 
+* correct_pokemon_edge - the function get a pokemon and return the edge that this pokemon is located in the graph by the pokemkn location
+* isOnEdge - there is 3 function with this name,  this function used by the correct_pokemon_edge to determine the pokemon correct edge on the graph.
+* init_Agents_by_game - this function sets the collection of the agents by the information from the game that the function gets as a string.
+the function create the collection and add al the detials from the json string to each agent
+* get_Agents_update - update all the agents in the arena, update each agents by the json string the function 
+
 
 
 
