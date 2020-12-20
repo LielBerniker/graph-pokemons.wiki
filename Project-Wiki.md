@@ -101,13 +101,37 @@ then check, if the new graph is connected with the same vertex, if so return tru
 *shortest Path Dist - return the shortest path from a vertex in the graph to a second vertex.
 return the distance only if there is a valid path from one vertex to the second and only if the vertex is in the graph, if not return -1. calculate the path by an inner function  short_path_by_edge
 *shortestPath -this function returns a list that contains the id of the vertices in the path from one vertex to another vertex, by the two id vertices the function gets, if there is no path between the two vertices or that one of the vertices is not in the graph return null. 
-doing so by using an inner function that return a hashmap that contain all of the vertices in the path and thier privies vertex in the path , with this information the function creta a list orderd by the id of the vertices in the path
-*short_path_by_edge - this an inner function that use an inner class caled node extend, this ckass gets a node and use its id and holds information about his prevuis - parent and its distance from a source node.
-this function return a hashmap conation all of the node extend that thier node in the path from thae two nodes, the function uses the dijkstra algorithm to find the shortest [ath between two vertices
-* save - this function crate a string orderd in a json patern that conation all of the graph information and save the json to a file ny the name of the string the function gets
-* load - load a graph and iniate the graph to the graph algorithems, laoding the grpah from a file named by the strinfg the function gets.
-this function uses an inner ckass caleed directed_weighted_graph_json_deserializer ,
-this class can crete a grpah by two type of json , after crating the graph return it ,
+doing so by using an inner function that returns a hashmap that contains all of the vertices in the path and their privies vertex in the path, with this information the function crete a list ordered by the id of the vertices in the path
+*short_path_by_edge - this an inner function that uses an inner class called node extend, this class gets a node and uses its id, and holds information about his previous - parent and its distance from a source node.
+this function return a hashmap conation all of the nodes extends that their node in the path from the two nodes, the function uses the Dijkstra algorithm to find the shortest [ath between two vertices
+* save - this function crate a string ordered in a JSON pattern that conation all of the graph information and save the JSON to a file by the name of the string the function gets
+* load - load a graph and initiate the graph to the graph algorithms, loading the graph from a file named by the string the function gets.
+this function uses an inner class called directed_weighted_graph_json_deserializer,
+this class can create a graph by two types of JSON, after crating the graph return it,
+
+The Pokemons game:
+
+the pokemon game is a game that operates by a server created by Boaz. Benmosche, the game contains 24 levels (0-23), each level operates with a graph, number of agents, and a number of pokemones.
+the purpose of the agents in the game is to eat as many pokemons as possible and get a higher score with the lowest number of moves they can make.
+each level had a different time to be completed, in our program, we create an algorithm that operates the agents that they will collect the higher score possible with the minimum number of moves. to complete the algorithm in the class Ex2, a class that operates the algorithms on the levels, the class uses many classes such as CL_Agent, Arena, CL_Pokemon.
+each level is represented on the screen with a graph, the agent's moves, pokemons , and the time lest to the specific level.
+
+Ex2:
+
+this class operate as a test class to the algorithms to make the higher score with the lowest amount of moves. the Ex2 class implements from the Runnable interface. 
+
+objects in the Ex2 class:
+* id - represent the id that the user insert then he can save his score with the id he inserted to the server.
+* scenario - the number of scenarios that the user will enter to play at, the number of levels 0-23.
+* user - refer to the thread that will run while using the function run in the class.
+* _screen - refer to a frame object that is a new window that the panel will operate on.
+* game_arena - an arena object that helps to calculate data for the algorithms in the Ex2.
+* entry - refer to the object that operates the window open at the begging of the game to calculate data about the id of the user and the scenario he chose.
+
+
+
+
+
 
 
 
