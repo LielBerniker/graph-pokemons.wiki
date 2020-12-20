@@ -222,8 +222,54 @@ functions in the CL_Agent class:
 * get_curr_fruit - return the current pokemon that the agent is looking for 
 * set_curr_fruit - set the pokemon that the agent will look for 
 * get_curr_edge - return the current edge of the agent by the nodes
-* set Point_arg - set the collection of the 
-* 
+* set Point_arg - set the collection of the agents by a list of nodes that go in the new path o the pokemon, use the list the function gets, and update the path.
+* getPoint_arg - return the collection of nodes in the path.
+* add_node_count - add 1 to the node counter that point to the current node in the path
+* getNode_counter - return the node counter 
+* setNode_counter - set the node counter that point to the node in the path
+
+ CL_Pokemon:
+the  CL_Pokemon class refers to the pokemons in the game, the class contains information about the pokemon.
+
+objects in the CL_Pokemon class:
+* _edge - refer to the edge the pokemon is located on
+* _value - the value of the pokemon 
+*  _type - the type of the pokemon ,  if the id of the source node of the edge is bigger than the id of the destination node the type is 1 if the opposite the type is -1.
+* _pos - the position of the pokemon by a 3-dimensional point.
+
+functions in the CL_Pokemon class:
+* toString - return a string of the information about the pokemon
+* get_edge - return the edge of the pokemon
+* getLocation - return the location of the pokemon by a 3-dimensional point
+* getType - return the type of the pokemon
+* getValue - return the value of the pokemon
+* compareTo - a corporation function that compares pokemons by their value
+* equals - return true only if the pokemons are equal, by their value, location, and type.
+
+Panel:
+this class represents a simple GUI class, should represent the graphic context of the game. this class extends JPanel
+
+ objects in the CL_Pokemon class:
+* ar - the Arena object that contains information about the game
+* _w2f - refer to a Range2Range object, that represents the location of the graph.
+
+ functions in the panel class:
+* update - update the arena object of the panel
+* update Frame - update the frame, and making adjustment between world range and frame range
+.* paint - paint the pokemones , graph, agents, and all the detail in the graphics context.
+*drawInfo - a function that used in the paint function
+* drawGraph - draw the graph with his nodes and edges.
+* draw Pokemons - draws different types of pokemons according to their position on the graph edges
+* drawAgants - drawing the agents and their value on the graph
+* drawNode - draw a node in the graph
+* draw Edge - draw an edge from the graph.
+* draw Clock - draw a cloak that counts the time to the end of the game
+* draw Title- draw a tittle in the graphic context of the game
+* draw level - draw on the screen the level of the game 
+
+
+
+
 
 
 
