@@ -143,14 +143,18 @@ then make the game move, that the function will not call a huge amount of moves,
 *init_graph_to_algo - this function get an information string of the graph in the game and a scenario number, then create a file with the scenario number that contains the graph information.
 then the graph algorithm loads the file with the graph scenario number.
 * init_pokemones  - this function gets information about the pokemons, creates a list of pekemons then initiates the pokemons in the arena object by the list. then return a Priority Queue of pokemons ordered by the highest vales in the top by the compare to function.
-* add_all_agents - this function add a number of agents acording to the number alowd in the information from the game. 
-when adding an agent set his starting vertex to br the vertex next to the highest value pokemon available.
-after finish adding the agents set eacg agent pokemon to serch .
+* add_all_agents - this function adds a number of agents according to the number allowed in the information from the game. 
+when adding an agent set his starting vertex to be the vertex next to the highest value pokemon available.
+after finish adding the agents set each agent pokemon to search.
 then initiate the arena collection of agents.
 * random_node - return a random node id from the current graph
-* game_full_move - this function is the mane function to make the updates according to the string information fron the game.
-first the function set the pokemons in the arena, then set the agents details in the arena, set the agents pokemon to serch and set the path of vertices agebts should take to get to the pokemon they loking for.
+* game_full_move - this function is the main function to make the updates according to the string information fron the game.
+first, the function set the pokemons in the arena, then set the agents details in the arena, set the agents pokemon to search, and set the path of vertices agents should take to get to the pokemon they looking for.
 * init_screen - initiate function to the frame in the bigging of the game
+
+
+
+
 
 
 
