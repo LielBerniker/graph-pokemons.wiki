@@ -131,9 +131,12 @@ objects in the Ex2 class:
 
 functions in the Ex2 class:
 *main - the main call the run function in two options, the first option is the 
-the user insert the id and the scenario number to the command line and then the thread run, the second option is the user can insert the id and scenario through the entry window.
-* run - this function oprate as the run for the thread in  the Ex2 class.
-this function 
+the user inserts the id and the scenario number to the command line and then the thread run, the second option is the user can insert the id and scenario through the entry window.
+* run - this function operates as the run for the thread in the Ex2 class.
+this function first create a game base on the scenario number the user insert, then login to the game with the id the user insert.
+then initite the graph to the grapgh algo by the information about the graph from the game. set the arena object to conatin the graph and the pokemons.
+then add al the agents to the game with the start vertex next to the pokemons with the hight value. 
+
 
 
 
