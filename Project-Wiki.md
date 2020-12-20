@@ -133,9 +133,13 @@ functions in the Ex2 class:
 *main - the main call the run function in two options, the first option is the 
 the user inserts the id and the scenario number to the command line and then the thread run, the second option is the user can insert the id and scenario through the entry window.
 * run - this function operates as the run for the thread in the Ex2 class.
-this function first create a game base on the scenario number the user insert, then login to the game with the id the user insert.
-then initite the graph to the grapgh algo by the information about the graph from the game. set the arena object to conatin the graph and the pokemons.
-then add al the agents to the game with the start vertex next to the pokemons with the hight value. 
+this function first creates a game base on the scenario number the user insert, then login to the game with the id the user inserts.
+then initiate the graph to the graph algorithm by the information about the graph from the game. set the arena object to contain the graph and the pokemons.
+then add all the agents to the game with the start vertex next to the pokemons with the highest value.
+ after all the initiate part the function runs the game.
+while the game is running the information about the pokemons, agents, and time left is updated to the graphic context of the game.
+the function call an inner function to set all the information in the arena , information about the agents and pokemons from the game.
+than make the game move, that the function will not call an huge amount of moves , the function use the sleep function on the teread . the time the function staed sleep deoends on if there is any agents in the same edge with a pokemon or that their is 7 seconds left to the game.
 
 
 
