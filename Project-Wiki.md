@@ -101,7 +101,7 @@ then check, if the new graph is connected with the same vertex, if so return tru
 *shortest Path Dist - return the shortest path from a vertex in the graph to a second vertex.
 return the distance only if there is a valid path from one vertex to the second and only if the vertex is in the graph, if not return -1. calculate the path by an inner function  short_path_by_edge
 *shortestPath -this function returns a list that contains the id of the vertices in the path from one vertex to another vertex, by the two id vertices the function gets, if there is no path between the two vertices or that one of the vertices is not in the graph return null. 
-doing so by using an inner function that returns a hashmap that contains all of the vertices in the path and their privies vertex in the path, with this information the function crete a list ordered by the id of the vertices in the path
+doing so by using an inner function that returns a hashmap that contains all of the vertices in the path and their privies vertex in the path, with this information the function create a list ordered by the id of the vertices in the path
 *short_path_by_edge - this an inner function that uses an inner class called node extend, this class gets a node and uses its id, and holds information about his previous - parent and its distance from a source node.
 this function return a hashmap conation all of the nodes extends that their node in the path from the two nodes, the function uses the Dijkstra algorithm to find the shortest [ath between two vertices
 * save - this function crate a string ordered in a JSON pattern that conation all of the graph information and save the JSON to a file by the name of the string the function gets
@@ -118,7 +118,7 @@ each level is represented on the screen with a graph, the agent's moves, pokemon
 
 Ex2:
 
-this class operate as a test class to the algorithms to make the higher score with the lowest amount of moves. the Ex2 class implements from the Runnable interface. 
+this class operates as a test class to the algorithms to make a higher score with the lowest amount of moves. the Ex2 class implements from the Runnable interface. 
 
 objects in the Ex2 class:
 * id - represent the id that the user insert then he can save his score with the id he inserted to the server.
