@@ -157,11 +157,11 @@ the Arena class help to contain information about the game, information about ag
  the Arena also contains functions that useful for the algorithms at the Ex2 class. 
 
 objects in the Arena class:
-*EPS1, EPS - this object help to manage the distance of eating a pokemon in the game
-*_gg - represent the graph that the game operates on
-*_pokemons - refer to a collection of the pokemons in the game
-*time - refer to the time until the end of the game
-*_info - refer to an information about the game
+* EPS1, EPS - this object help to manage the distance of eating a pokemon in the game
+* _gg - represent the graph that the game operates on
+* _pokemons - refer to a collection of the pokemons in the game
+* time - refer to the time until the end of the game
+* _info - refer to an information about the game
 *
 
 
