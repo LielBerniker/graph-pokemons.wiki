@@ -161,8 +161,8 @@ objects in the Arena class:
 * _gg - represent the graph that the game operates on
 * _pokemons - refer to a collection of the pokemons in the game
 * time - refer to the time until the end of the game
-* _info - refer to information about the game
-* MIN , MAX - refer to a minimum and maximum points
+* _info - refers to information about the game
+* MIN, MAX - refer to a minimum and maximum points
 *  agents_information - a collection that holds all of the information about the agents
 
 functions in the Arena class:
@@ -187,8 +187,43 @@ the function create the collection and add al the details from the JSON string t
 * json2Pokemons_update - the function gets a JSON string that contains information about the pokemons in the game, and with the information update the information about the pokemons in the arena.
 * closest_pokemon - the function gets an agent and returns the closest pokemon 
 from the pokemons that no agent is looking for them.
-* on_pokemon_edge - return true if one of the agents is currently in the same edge as the pokemon is in a search for.
+* on_pokemon_edge - return true if one of the agents is currently on the same edge as the pokemon is in a search for.
+ 
+ CL_Agent:
+this class refer to an agent and the information about the specific agent
+this class is used by the Arena class.
 
+objects in the Arena class:
+* _curr_edge - refer to the current edge that the agent is located on
+* _gg - refer to the graph the agent operate on 
+* _curr_node - refer to the last vertex the agent went from or is located at
+* _id - an id of the agent
+* _value - return the current value of the agent, can be changed after eating a pokemon
+* _curr_fruit - refer to the pokemon the agent is in a search for
+* _pos - the position of the agent.
+*  _speed - the speed of the agent
+* point_arg - this collection holds the information about the id of the vertices in the agent path
+* node_counter - refer to the pointer to the current vertex in the path of the agent to the pokemon.
+
+functions in the CL_Agent class:
+* update - update the agent detail by the JSON string the function gets
+* get Src Node - return the source vertex the agent went from
+* toJSON - a function that generates a JSON string from the information of the agent.
+* setMoney - set the current value of the agent.
+* setCurrNode - set the current node of the agent.
+* isMoving - return true or false if the agent is on a move 
+* toString - return a JSON string of the agent
+* getID - return the id of the agent 
+* getLocation - return the current location of the agent
+* getValue - return the current value of the agent
+* get Next Node - return the destination vertex for the agent
+* get Speed - return the speed of the agent
+* set Spee - set the speed of the agent 
+* get_curr_fruit - return the current pokemon that the agent is looking for 
+* set_curr_fruit - set the pokemon that the agent will look for 
+* get_curr_edge - return the current edge of the agent by the nodes
+* set Point_arg - set the collection of the 
+* 
 
 
 
