@@ -16,7 +16,7 @@ I will explain each class and its usability.
 this class represent a vertex in a graph, the NodeData implements from the node_data interface
 
 ### objects of the NodeData class:
-* *key* - the node contains a unique key that represents his id
+* **key** - the node contains a unique key that represents his id
 * *Node_Location* - a location the represent as an object of Geo_Location, an inner class in the NodeData,
  that holds the location of the node by a point with values of x,y,z.
 * *Node_Info *- the node contains info that can be used to insert information about the specific node
